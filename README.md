@@ -1,18 +1,16 @@
-# 👋🧩 Morphe Patches template
+# 👋🧩 Nik2143 Patches
 
-Template repository for Morphe Patches.
+Morphe patches by Nik2143.
 
 ## ❓ About
 
-Patches for apps I like.
-
-<!-- TODO: Update this about section with a brief introduction/summary about this repo and what it offers. -->
+Patches for apps I like, such as a dark mode for Trenitalia.
 
 ### How to use these patches
 
-Click the button below, or manually add this repo url to Morphe Manager: https://github.com/xyz-user/xyz-patches
+Click the button below, or manually add this repo url to Morphe Manager: https://github.com/Nik2143/nik2143-patches
 
-<a href="https://morphe.software/add-source?github=xyz-user/xyz-patches">
+<a href="https://morphe.software/add-source?github=Nik2143/nik2143-patches">
   <img src=".github/assets/add-to-morphe.svg" alt="Add to Morphe" height="48">
 </a>
 
@@ -147,4 +145,4 @@ See the [Morphe documentation](https://github.com/MorpheApp/morphe-documentation
 
 ## 📜 License
 
-UserXYZ Patches are licensed under the [GNU General Public License v3.0](LICENSE)
+Nik2143 Patches are licensed under the [GNU General Public License v3.0](LICENSE)
