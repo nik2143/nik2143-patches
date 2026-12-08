@@ -1,5 +1,46 @@
 {
   "NOTE": "Do NOT manually edit this file. This file is automatically updated when semantic release (release.yml) runs. Manually editing this file can break your releases and break third party tools that use this file.",
-  "version": "0.0.0",
-  "patches": []
+  "version": "1.0.0-dev.1",
+  "patches": [
+    {
+      "name": "Dark mode",
+      "description": "Adds a dark theme that follows the system dark mode setting.",
+      "default": true,
+      "category": null,
+      "compatiblePackages": [
+        {
+          "packageName": "com.lynxspa.prontotreno",
+          "name": "Trenitalia",
+          "description": null,
+          "apkFileType": null,
+          "appIconColor": null,
+          "signatures": null,
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": "13.800.0",
+              "versionCodes": null,
+              "isExperimental": false,
+              "minSdk": 24,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "key": "background",
+          "title": "Background",
+          "description": "Main background color in dark mode, as #AARRGGBB.",
+          "required": true,
+          "type": "java.lang.String (Kotlin reflection is not available)",
+          "default": "#FF121212",
+          "values": {
+            "Dark grey": "#FF121212",
+            "Black (AMOLED)": "#FF000000"
+          }
+        }
+      ]
+    }
+  ]
 }
